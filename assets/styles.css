@@ -125,8 +125,19 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2.1r
 .legal th{background:var(--panel);color:var(--text-soft)}
 .table-wrap{overflow-x:auto}
 .toc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.25rem;margin-bottom:1.5rem}
-.toc ol{margin:.25rem 0 0;padding-left:1.25rem}
+.toc ol,.toc ul{margin:.25rem 0 0;padding-left:1.25rem}
 .toc a{text-decoration:none}
+.toc li{margin:.2rem 0;break-inside:avoid}
+@media (min-width:640px){
+  .toc ol,.toc ul{columns:2;column-gap:1.5rem}
+}
+h1,h2,h3,[id]{scroll-margin-top:5.25rem}
+.legal .notice{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--radius);padding:1rem 1.15rem}
+.legal h2.part{text-align:center;letter-spacing:.14em;font-size:1.05rem;margin-bottom:.35rem}
+.legal h2.part + h2.part{margin-top:.15rem;letter-spacing:.06em;font-size:1.15rem}
+.legal .sig{margin-bottom:.35rem}
+.legal .doc-end{text-align:center;letter-spacing:.35em;color:var(--gold);margin-top:2.5rem}
+.legal p,.legal li,.legal h2{overflow-wrap:break-word}
 
 /* FAQ */
 details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;margin:.75rem 0}
@@ -139,7 +150,7 @@ details > div{padding-bottom:1rem;color:var(--muted)}
 /* Footer */
 .site-footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted);font-size:.9rem}
 .footer-inner{display:grid;gap:1.5rem}
-@media (min-width:760px){.footer-inner{grid-template-columns:2fr 1fr 1fr}}
+@media (min-width:760px){.footer-inner{grid-template-columns:1.45fr .85fr 1.2fr}}
 .site-footer img{width:150px;margin-bottom:.5rem}
 .site-footer ul{list-style:none;padding:0;margin:0}
 .site-footer li{margin:.35rem 0}
